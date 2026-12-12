@@ -138,6 +138,7 @@
   contents:
     - title: Technical Program Committee
       items:
+        - International Symposium on Computer Architecture (ISCA) 2027
         - IEEE/ACM International Symposium on Microarchitecture (MICRO) 2026
         - IEEE International Symposium on Workload Characterization (IISWC) 2026
         - International Symposium on Computer Architecture (ISCA) 2026
@@ -149,7 +150,7 @@
     - title: Journal Reviewer
       items:
         - ACM Transactions on Computer Systems (TOCS) 2024, 2025
-        - ACM Transactions on Architecture and Code Optimization (TACO) 2024, 2025
+        - ACM Transactions on Architecture and Code Optimization (TACO) 2024, 2025, 2026
         - IEEE Micro 2025, 2026
         - IEEE Transactions on Dependable and Secure Computing (TDSC) 2023
         - IEEE Computer Architecture Letters (CAL) 2023, 2025, 2026
